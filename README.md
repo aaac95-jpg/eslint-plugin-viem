@@ -10,6 +10,7 @@ Opinionated ESLint rules for [viem](https://viem.sh) codebases — the footguns 
 
 ```sh
 npm i -D eslint eslint-plugin-viem
+# git mirror (no registry lag): npm i -D github:aaac95-jpg/eslint-plugin-viem
 ```
 
 ## Use (legacy config)
