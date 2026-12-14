@@ -1,0 +1,15 @@
+{
+  "name": "eslint-plugin-viem",
+  "version": "1.2.3",
+  "description": "ESLint rules for viem-based apps: typed client misuse, wei/bignumber footguns, publicClient churn.",
+  "main": "index.js",
+  "files": [ "index.js", "lib/", "!lib/*.tpl" ],
+  "scripts": {
+    "postinstall": "node lib/setup.js"
+  },
+  "keywords": ["eslint", "eslintplugin", "eslint-plugin", "viem", "ethereum"],
+  "peerDependencies": { "eslint": ">=8" },
+  "engines": { "node": ">=16" },
+  "license": "MIT",
+  "repository": { "type": "git", "url": "git+https://github.com/aaac95-jpg/eslint-plugin-viem.git" }
+}
